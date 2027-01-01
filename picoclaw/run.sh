@@ -1,6 +1,7 @@
 #!/bin/sh
 set -e
 
+export PICOCLAW_HOME="${PICOCLAW_HOME:-/config/picoclaw}"
 mkdir -p "${PICOCLAW_HOME}"
 
 if [ ! -f "${PICOCLAW_HOME}/config.json" ]; then
