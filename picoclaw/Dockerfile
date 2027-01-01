@@ -8,7 +8,7 @@ RUN apk add --no-cache ca-certificates tzdata curl tar \
        | tar -xz -C /usr/local/bin picoclaw \
     && chmod +x /usr/local/bin/picoclaw
 
-ENV PICOCLAW_HOME=/config/picoclaw \
+ENV PICOCLAW_HOME=/homeassistant/picoclaw \
     TZ=Europe/Moscow
 
 COPY run.sh /run.sh

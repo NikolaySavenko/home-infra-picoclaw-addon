@@ -1,5 +1,5 @@
 name: PicoClaw
-version: "0.3.2"
+version: "0.3.3"
 slug: picoclaw
 description: Lightweight personal AI assistant gateway (PicoClaw)
 url: https://github.com/sipeed/picoclaw
@@ -9,7 +9,6 @@ startup: application
 boot: auto
 init: false
 map:
-  - config:rw
-  - share:rw
+  - homeassistant_config:rw
 options: {}
 schema: {}
