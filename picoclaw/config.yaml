@@ -1,5 +1,5 @@
 name: PicoClaw
-version: "0.3.3"
+version: "0.3.4"
 slug: picoclaw
 description: Lightweight personal AI assistant gateway (PicoClaw)
 url: https://github.com/sipeed/picoclaw
@@ -12,3 +12,7 @@ map:
   - homeassistant_config:rw
 options: {}
 schema: {}
+ports:
+  18790/tcp: 18790
+ports_description:
+  18790/tcp: PicoClaw gateway (Pico WebSocket channel for LAN clients)
